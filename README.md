@@ -26,7 +26,7 @@
 | 子项目仓库 (Repository) | 中文名称与定位 | 技术栈 (Tech Stack) | 状态 |
 |---|---|---|---|
 | **[999ROBOT-Motor-Control-App](https://github.com/zhangdong-cheku/999ROBOT-Motor-Control-App)** | **999ROBOT 电机板控制 APP（小墨测试）**<br>面向 ESP32 双路差速底盘的纯离线 Android 蓝牙（BLE NUS）遥控器、300 ms 租约安全急停与双通道实时电流/峰值/电压/纹波示波器 | Java · Android BLE · Zero-Gradle Python Builder | 已发布 (`v1.2.0`) |
-| **[999ROBOT-Dual-Phone-DGPS](https://github.com/zhangdong-cheku/999ROBOT-Dual-Phone-DGPS)** | **999ROBOT 双手机 GPS 差分高精度定位系统**<br>利用两台支持 Android 原始卫星观测值（`GnssMeasurementsEvent` L1/L5 伪距与载波相位）的智能手机组成「基准站 + 车端流动站」，实现免专用 RTK 硬件的户外高精度相对定位 | Android Raw GNSS · Double-Difference EKF · Python / Java | 架构孵化与持续更新 |
+| **[999ROBOT-Dual-Phone-DGPS](https://github.com/zhangdong-cheku/999ROBOT-Dual-Phone-DGPS)** | **999ROBOT 双手机 GPS 差分高精度定位系统**<br>面向 Android 10+（`API 29 ~ 35`）的一机三模双频（`L1/L5` + `B1I/B2a`）双差载波相位 + TDCP + ESKF 实时高精度定位软件与六维精度评判系统（内置导航原点 3s 快速标定与卷尺真值核验） | Java · Android 10+ Raw GNSS · ESKF · Python Builder & Evaluator | 已发布 (`v1.0.0`) |
 
 ---
 
