@@ -7,6 +7,7 @@
 
 [![License: GPL v3 + NO CLAUDE](https://img.shields.io/badge/License-GPL%20v3%20%2B%20NO%20CLAUDE-red.svg)](./LICENSE)
 [![Commercial License](https://img.shields.io/badge/Commercial-单独开发者授权-d97706.svg)](#开源与商业授权--license--commercial-licensing)
+[![Developer Community](https://img.shields.io/badge/开发者社区%20QQ群-897423273-0284c7.svg)](#开发者社区--developer-community)
 [![Ecosystem](https://img.shields.io/badge/MOOC2.AI-张工的车库-7c3aed.svg)](https://mooc2.ai)
 [![CAD & Sim](https://img.shields.io/badge/Parametric%20CAD-AISCAD-0f766e.svg)](https://github.com/zhangdong-cheku/AISCAD)
 
@@ -34,6 +35,16 @@
 ## 关联工具与生态 / Companion Tools
 
 - **[AISCAD](https://github.com/zhangdong-cheku/AISCAD)** — 参数化三维 CAD、`.scadz` 多零件拆装、MuJoCo/Rapier 物理运动仿真与有限元受力分析一体化工作台（可直接打开和仿真 999ROBOT 结构件）。
+
+---
+
+## 开发者社区 / Developer Community
+
+欢迎加入 **999ROBOT · 手搓机器人** 开发者社区交流 QQ 群（群号：`897423273`），探讨底盘驱动电控、蓝牙示波调试、双手机融合定位与具身机器人软硬件开发：
+
+<p align="center">
+  <img src="./QQ群/QQ群.png" alt="999ROBOT 开发者社区交流 QQ 群二维码 (897423273)" width="320"/>
+</p>
 
 ---
 
